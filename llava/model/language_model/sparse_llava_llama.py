@@ -12,7 +12,7 @@ from transformers.modeling_outputs import CausalLMOutputWithPast
 from transformers.generation.utils import GenerateOutput
 
 from ..llava_arch import LlavaMetaModel, LlavaMetaForCausalLM
-from .modelling_sparse_llama import LlamaDynamicvitModel, LlamaDynamicvitForCausalLM
+from .modelling_new_llama import LlamaDynamicvitModel, LlamaDynamicvitForCausalLM
 from .llava_llama import LlavaLlamaModel
 
 

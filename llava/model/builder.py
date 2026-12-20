@@ -9,7 +9,7 @@ from llava.constants import DEFAULT_IMAGE_PATCH_TOKEN, DEFAULT_IM_START_TOKEN, D
 
 import logging
 
-from llava.model.language_model.modelling_sparse_llama import LlamaDynamicvitFlashAttention2
+from llava.model.language_model.modelling_new_llama import LlamaDynamicvitFlashAttention2
 logging.basicConfig(level = logging.INFO, format = '%(asctime)s - %(name)s - %(levelname)s - %(message)s')
 eval_logger = logging.getLogger(__name__)
 
